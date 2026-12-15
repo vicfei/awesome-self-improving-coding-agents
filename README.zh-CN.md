@@ -123,7 +123,9 @@ flowchart LR
 |---|---|---|
 | [prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 面向编码工作流与长时自治任务的自改进 RLM（推理语言模型）智能体。 | 🔄 |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 大规模开源编码智能体平台——许多自改进实验运行的基础底座。 | 🧩 |
-| [SWE-agent](https://github.com/SWE-agent/SWE-agent) | 经典的 issue 解决 harness；把"智能体-计算机接口"变成一门设计学科。 | 🧩 |
+| [SWE-agent](https://github.com/SWE-agent/SWE-agent) | 经典的 issue 解决 harness；把"智能体-计算机接口"变成一门设
+
+计学科。 | 🧩 |
 | [Letta](https://github.com/letta-ai/letta) | 有持久记忆的有状态智能体——自改进所依赖的记忆层。 | 🧩 |
 | [reef](https://github.com/Human-Agent-Society/reef) | 面向持续自改进智能体的基础设施。 | 🧩 |
 | [Raven](https://github.com/EverMind-AI/Raven) | "harness 中的 harness"——为 RSI 而建的持久自进化元 harness。 | 🔁 |
@@ -140,7 +142,7 @@ flowchart LR
 | [Agent-R1](https://github.com/AgentR1/Agent-R1) · [论文](https://arxiv.org/abs/2511.14460) | 步级 MDP 的智能体 RL 框架——工具调用型编码智能体的训练底座；新增在线策略蒸馏（OPD）。 | 🧩 |
 | [uni-agent](https://github.com/verl-project/uni-agent) — verl 项目 | 让任意编码智能体 harness 变得可训练：模型端点过 Uni-Agent 网关，长程轨迹即规模化变成 SFT/RL 数据。 | 🧩 |
 | [PenguinHarness](https://github.com/Prism-Shadow/penguin-harness) — Prism-Shadow | harness 层 RSI 的产品化：OPRO / APE / ACE / AWM 作为可插拔工具包跑在同一记分板上，带版本快照与回滚；为开源模型调优。 | 🔄 |
-
+| [HarnessDistill](https://github.com/liubendou/harness-distill) | 在本地沙箱挖掘 6 套编码智能体框架 × 4 种语言（中/英/日/俄）的 SWE-bench 能力上限，并以不到 $2 算力脱壳蒸馏为 95.7 MB llama.cpp GGUF LoRA（留出未见真题裸考 27.5% → 40.0%，中文翻倍至 2.0× 且 0 回退）。 | 🔄 |
 ## 基准
 
 | 基准 | 度量什么 | 链接 |
