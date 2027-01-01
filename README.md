@@ -140,6 +140,7 @@ flowchart LR
 | [Agent-R1](https://github.com/AgentR1/Agent-R1) · [paper](https://arxiv.org/abs/2511.14460) | Step-level MDP agentic RL framework — the training substrate for tool-using coding agents; adds Online Policy Distillation. | 🧩 |
 | [uni-agent](https://github.com/verl-project/uni-agent) — verl project | Make any coding-agent harness trainable: route its model endpoint through the Uni-Agent Gateway and long-horizon trajectories become SFT/RL data at scale. | 🧩 |
 | [PenguinHarness](https://github.com/Prism-Shadow/penguin-harness) — Prism-Shadow | Harness-level RSI, productized: OPRO / APE / ACE / AWM as pluggable toolkits running on one scoreboard, with per-version snapshots and rollback; tuned for open models. | 🔄 |
+| [HarnessDistill](https://github.com/liubendou/harness-distill) | Harvests multi-harness (6 coding agents) × multi-language (EN/ZH/JA/RU) SWE-bench upper bounds and distills them into a 95.7 MB llama.cpp GGUF LoRA for under $2 (27.5% → 40.0% naked held-out, ZH 2.0× with 0 regressions). | 🔄 |
 
 ## Benchmarks
 
